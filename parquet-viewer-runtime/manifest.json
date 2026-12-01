@@ -1,8 +1,8 @@
 {
   "source": "parquet-viewer",
   "version": "0.1.31",
-  "script": "./assets/parquet-viewer-dxhe7e1dd2f19b7f9ec.js",
-  "wasm": "./assets/parquet-viewer_bg-dxh3c59a1be526d75f.wasm",
+  "script": "./assets/parquet-viewer-dxh8e16f83a4d13c6.js",
+  "wasm": "./assets/parquet-viewer_bg-dxheb269b9620766fa8.wasm",
   "styles": [
     "./assets/tailwind-dxh7de33b177653975.css",
     "./assets/main-dxhafef5d1d53d41aa.css",
